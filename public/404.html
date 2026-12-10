@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <title>gomezz.exe</title>
+    <script>
+      // Truco SPA para GitHub Pages: las rutas como /proyectos no existen
+      // como archivos, así que este 404 las convierte en /?/proyectos y
+      // el script de index.html las restaura para el router de React.
+      var path = window.location.pathname
+      var url = '/?/' + path.replace(/&/g, '~and~') + window.location.hash
+      window.location.replace(url)
+    </script>
+  </head>
+  <body></body>
+</html>

@@ -8,7 +8,7 @@
 
     <!-- Open Graph: cómo se ve la web al compartirla en redes -->
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="adri.exe — programando mi futuro" />
+    <meta property="og:title" content="gomezz.exe — programando mi futuro" />
     <meta property="og:description" content="Adolescente construyendo tecnología de verdad: IA, apps y webs. Documentando el camino de cero a algo grande." />
     <meta property="og:image" content="/og-cover.png" />
     <meta property="og:locale" content="es_ES" />
@@ -16,7 +16,18 @@
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="theme-color" content="#08070d" />
 
-    <title>adri.exe — programando mi futuro</title>
+    <title>gomezz.exe — programando mi futuro</title>
+
+    <!-- Restaura la ruta real tras el redirect del 404.html de GitHub Pages -->
+    <script>
+      ;(function () {
+        var q = window.location.search
+        if (q.indexOf('?/') === 0) {
+          var path = q.slice(2).replace(/~and~/g, '&')
+          window.history.replaceState(null, '', path + window.location.hash)
+        }
+      })()
+    </script>
   </head>
   <body>
     <div id="root"></div>

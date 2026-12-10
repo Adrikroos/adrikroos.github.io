@@ -18,7 +18,7 @@ export type Localized = Record<Lang, string>
 //    cámbialo aquí una sola vez y se actualiza en todas partes.
 // ------------------------------------------------------------
 export const identity = {
-  handle: 'adri.exe',
+  handle: 'gomezz.exe',
   nombre: 'Adrián',
   tagline: {
     es: 'Programando mi futuro.',

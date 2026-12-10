@@ -1,6 +1,14 @@
 # Notas de la web personal — adrian-web
 
-## Cómo arrancarla (cada vez que quieras verla)
+## LA WEB ESTÁ PUBLICADA: https://adrikroos.github.io/
+
+- Repo: `github.com/Adrikroos/adrikroos.github.io` (público)
+- Cada `git push` a `main` redepliega solo en ~30s (GitHub Actions)
+- Handle definitivo: **gomezz.exe**
+- Avatar IA instalado en `public/adrian.jpg` — para cambiarlo basta
+  reemplazar ese archivo (un selfie real funcionaría igual de bien)
+
+## Cómo arrancarla en local (para editar y probar)
 
 ```
 cd C:\Users\juana\OneDrive\Desktop\adrian-web
@@ -23,26 +31,25 @@ recarga sola con el cambio.
 - `src/components/` — piezas reutilizables (Hero, Nav, Footer, Reveal…)
 - Rutas en `src/App.tsx` — añadir una página = añadir un `<Route>`
 
-## Mejoras pendientes (retomar mañana)
+## Mejoras pendientes
 
-- [ ] **Foto de Adrián con tratamiento cyber** en la portada — selfie real
-      con marco neón/efecto que la haga profesional (hueco preparado para
-      cuando la tengamos)
-- [ ] **Capturas reales de cada proyecto** en sus páginas individuales
-      (screenshots de ClipLab, las apps, StudyOS, el curso de inglés)
-- [ ] **Decidir el handle definitivo** — ahora es `adri.exe` de placeholder;
-      se cambia en una línea de `content.ts` (`identity.handle`)
-- [ ] **Handles reales de redes** — YouTube/TikTok/Instagram/X/GitHub tienen
-      `@tu_usuario` de placeholder en `content.ts` (sección 5)
-- [ ] **URLs reales de descarga** — cuando se suba un exe/APK a GitHub
-      Releases o Drive, pegar la URL en `descargas` de cada proyecto y el
-      botón "próximamente" se convierte en descarga real automáticamente
+- [x] Foto/avatar cyber en la portada — avatar IA instalado
+- [x] Capturas reales de ClipLab y StudyOS en sus páginas
+- [x] Handle definitivo — gomezz.exe
+- [x] Menú móvil con hamburguesa
+- [x] Publicar la web — https://adrikroos.github.io/
+- [ ] **Capturas de InglesApp y curso de inglés** — sus páginas aún no
+      tienen capturas (son Android/Python, más difíciles de fotografiar)
+- [ ] **Handles reales de redes** — `@tu_usuario` de placeholder en
+      `content.ts` (sección 5). El GitHub real es github.com/Adrikroos
+- [ ] **URLs reales de descarga** — pegar URL en `descargas` de cada
+      proyecto y el botón "próximamente" se convierte en descarga real
 - [ ] **Nombre del canal de YouTube** — pendiente de decisión
-- [ ] **Publicar la web en internet** — dominio (.com/.dev/.es) + hosting
-      gratis (Vercel/Netlify/GitHub Pages) cuando esté lista para enseñar
-- [ ] **Camino a app** — la web está hecha con React: cuando toque, se
-      convierte en app con Capacitor o se reescribe en React Native/Expo
-      reutilizando contenido y diseño
+- [ ] **Dominio propio** (~10€/año) — gomezz.exe no es dominio válido;
+      opciones: gomezz.dev, gomezexe.com, adriangomez.dev… se enlaza en
+      Settings > Pages del repo cuando se compre
+- [ ] **PRIORIDAD SIGUIENTE: mejorar ClipLab al máximo y luego
+      convertirla en app nativa Android** (decisión de Adrián 10-dic)
 
 ## Estado técnico
 

@@ -120,6 +120,9 @@ export interface Project {
   porQue: Localized
   tech: string[]
   descargas: Download[]
+  // Capturas reales del proyecto — archivos en `public/proyectos/`.
+  // Se muestran en la página individual dentro de un marco de navegador.
+  capturas: string[]
 }
 
 export const projects: Project[] = [
@@ -142,6 +145,7 @@ export const projects: Project[] = [
       { label: { es: 'Descargar para Windows', en: 'Download for Windows' }, url: '#' },
       { label: { es: 'Ver código fuente', en: 'View source code' }, url: '#' },
     ],
+    capturas: ['/proyectos/cliplab.png'],
   },
   {
     id: 'apps',
@@ -161,6 +165,7 @@ export const projects: Project[] = [
     descargas: [
       { label: { es: 'Descargar APK Android', en: 'Download Android APK' }, url: '#' },
     ],
+    capturas: [],
   },
   {
     id: 'webs',
@@ -180,6 +185,7 @@ export const projects: Project[] = [
     descargas: [
       { label: { es: 'Abrir StudyOS', en: 'Open StudyOS' }, url: '#' },
     ],
+    capturas: ['/proyectos/studyos.png'],
   },
   {
     id: 'ingles',
@@ -199,6 +205,7 @@ export const projects: Project[] = [
     descargas: [
       { label: { es: 'Abrir las herramientas', en: 'Open the tools' }, url: '#' },
     ],
+    capturas: [],
   },
 ]
 

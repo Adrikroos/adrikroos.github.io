@@ -84,6 +84,28 @@ export function ProjectDetailPage() {
           </div>
         </Reveal>
 
+        {/* Capturas reales en marco de navegador */}
+        {project.capturas.length > 0 && (
+          <Reveal delay={450}>
+            <div className="mt-12 space-y-8">
+              {project.capturas.map((src, i) => (
+                <div key={i} className="rounded-xl border border-line bg-panel/80 overflow-hidden shadow-[0_20px_60px_rgba(255,45,120,0.12)] neon-frame">
+                  {/* Cromo de navegador */}
+                  <div className="flex items-center gap-1.5 px-4 py-2.5 border-b border-line bg-void/60">
+                    <span className="w-2.5 h-2.5 rounded-full bg-neon/80" />
+                    <span className="w-2.5 h-2.5 rounded-full bg-ember/80" />
+                    <span className="w-2.5 h-2.5 rounded-full bg-mist/40" />
+                    <span className="ml-3 flex-1 max-w-xs font-mono text-[10px] text-mist/70 bg-panel border border-line rounded-md px-2.5 py-1 truncate">
+                      {project.nombre.toLowerCase().replace(/\s+/g, '')}.app
+                    </span>
+                  </div>
+                  <img src={src} alt={`${project.nombre} en funcionamiento`} className="w-full block" loading="lazy" />
+                </div>
+              ))}
+            </div>
+          </Reveal>
+        )}
+
         {/* Descargas */}
         <Reveal delay={500}>
           <div className="mt-14">

@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom'
 import { identity, ui } from '../content'
 import { useLang } from '../lang'
 import { Reveal } from './Reveal'
+import { CyberPhoto } from './CyberPhoto'
 
 function useTypewriter(lines: string[]) {
   const [done, setDone] = useState<string[]>([])
@@ -87,8 +88,15 @@ export function Hero() {
           </div>
         </Reveal>
 
-        {/* Nombre grande + tagline */}
+        {/* Foto cyber — pon tu selfie en public/adrian.jpg y aparece aquí */}
         <Reveal delay={150}>
+          <div className="mb-8">
+            <CyberPhoto />
+          </div>
+        </Reveal>
+
+        {/* Nombre grande + tagline */}
+        <Reveal delay={250}>
           <h1 className="font-display font-bold tracking-tight leading-none">
             <span className="block text-6xl md:text-8xl text-gradient drop-shadow-[0_0_35px_rgba(255,45,120,0.25)]">
               {identity.handle}
